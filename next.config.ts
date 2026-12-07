@@ -31,6 +31,7 @@ const nextConfig = {
   productionBrowserSourceMaps: false,
   // Prevent Next.js internals (msw testmode, playwright) from being bundled server-side
   // This fixes the 5.4s "11irsd9k2.msw.js" chunk appearing in production builds
+  
   serverExternalPackages: ['msw', '@mswjs/interceptors'],
   experimental: {
     optimizeCss: true,
